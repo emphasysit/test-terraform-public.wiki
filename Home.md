@@ -1,3 +1,3 @@
 Welcome to the test-terraform-public wiki!
 
-[Link Text](Second Page of Wiki)
+[Second Page of Wiki](https://github.com/emphasysit/test-terraform-public/wiki/second-page-of-wiki)
